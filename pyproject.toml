@@ -1,0 +1,12 @@
+[project]
+name = "unlike-instagram"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "black==25.1.0",
+    "instagrapi",
+]
+
+[tool.uv.sources]
+instagrapi = { git = "https://github.com/Quozul/instagrapi.git", branch = "fix/optional-properties" }
